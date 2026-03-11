@@ -58,10 +58,17 @@ flutter:
   uses-material-design: true
 
   assets:
+<<<<<<< HEAD
   - assets/images/
   - assets/images/dino/
   - assets/images/cacti/
   - assets/images/ptera/
+=======
+    - assets/images/
+    - assets/images/dino/
+    - assets/images/cacti/
+    - assets/images/ptera/
+>>>>>>> master
 
   # To add assets to your application, add an assets section, like this:
   # assets:
